@@ -1,0 +1,6 @@
+{
+  "name": "HeartWise",
+  "description": "HeartWise is an educational heart disease risk prediction demo featuring a 3-step interactive assessment, circular probability gauge, heart-health guidance, and printable reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
